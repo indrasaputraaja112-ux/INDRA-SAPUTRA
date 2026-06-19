@@ -1,0 +1,1195 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INDRA SAPUTRA - PORTFOLIO HERO MYTHICAL GLORY</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Space+Grotesk:wght@500;700&family=Cinzel:wght@600;700;800;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ml: {
+                            gold: '#ffd700',
+                            goldLight: '#fff2a3',
+                            goldDark: '#b8860b',
+                            blue: '#00d2ff',
+                            darkBlue: '#005b9f',
+                            purple: '#9d00ff',
+                            obsidian: '#03010a',
+                            panel: '#0d0722',
+                            panelLight: '#180f3d',
+                            border: '#301864'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        display: ['Space Grotesk', 'sans-serif'],
+                        cinzel: ['Cinzel', 'serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #03010a;
+        }
+        .font-cinzel {
+            font-family: 'Cinzel', serif;
+        }
+        /* MLBB Golden-Cyan Border Glow */
+        .ml-gold-glow {
+            box-shadow: 0 0 15px rgba(255, 215, 0, 0.25), 0 0 30px rgba(0, 210, 255, 0.15);
+        }
+        .ml-cyan-glow {
+            box-shadow: 0 0 20px rgba(0, 210, 255, 0.35);
+        }
+        .ml-mythic-glow {
+            box-shadow: 0 0 25px rgba(157, 0, 255, 0.3), 0 0 50px rgba(0, 210, 255, 0.2);
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #03010a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(to bottom, #ffd700, #00d2ff);
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #00d2ff;
+        }
+        /* Grid and scanline details for ML interface vibe */
+        .ml-scanlines {
+            background: linear-gradient(
+                rgba(18, 10, 36, 0) 50%, 
+                rgba(0, 0, 0, 0.25) 50%
+            ), linear-gradient(
+                90deg, 
+                rgba(255, 0, 0, 0.03), 
+                rgba(0, 255, 0, 0.01), 
+                rgba(0, 0, 255, 0.03)
+            );
+            background-size: 100% 4px, 6px 100%;
+        }
+        /* Diagonal cuts for UI panels */
+        .clip-diagonal {
+            clip-path: polygon(0 0, 95% 0, 100% 15px, 100% 100%, 5% 100%, 0 95%);
+        }
+        .clip-avatar-frame {
+            clip-path: polygon(50% 0%, 93% 25%, 93% 75%, 50% 100%, 7% 75%, 7% 25%);
+        }
+    </style>
+</head>
+<body class="text-slate-100 min-h-screen selection:bg-ml-purple selection:text-white overflow-x-hidden ml-scanlines">
+
+    <!-- TOP CONTROL STATUS HEADER (Like top bar of ML lobby) -->
+    <div class="fixed top-0 left-0 w-full z-50 bg-black/90 border-b-2 border-ml-gold/40 px-4 py-2.5 flex items-center justify-between text-[11px] font-mono tracking-wider">
+        <div class="flex items-center gap-4">
+            <span class="text-ml-gold flex items-center gap-1.5 font-bold"><i class="fa-solid fa-signal text-emerald-400"></i> MS 15</span>
+            <span class="hidden sm:inline text-slate-400">|</span>
+            <span class="hidden sm:inline text-slate-300">SERVER: PNUP-STUDENT</span>
+        </div>
+        
+        <!-- Live System Clock -->
+        <div class="flex items-center gap-6">
+            <div class="flex items-center gap-1.5">
+                <i class="fa-solid fa-coins text-ml-gold"></i>
+                <span class="text-slate-200">BP: <span class="text-ml-gold font-bold">202,500</span></span>
+            </div>
+            <div class="flex items-center gap-1.5">
+                <i class="fa-solid fa-gem text-ml-blue"></i>
+                <span class="text-slate-200">DIAMOND: <span class="text-ml-blue font-bold">100,600</span></span>
+            </div>
+            <div class="flex items-center gap-1.5">
+                <i class="fa-solid fa-ticket text-purple-400"></i>
+                <span class="text-slate-200">TICKET: <span class="text-purple-400 font-bold">2007</span></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Bar (ML Lobby Main Menu Style) -->
+    <nav class="fixed top-[32px] left-0 w-full z-40 bg-ml-obsidian/85 backdrop-blur-md border-b border-ml-border/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex items-center gap-3">
+                    <div class="w-11 h-11 bg-gradient-to-tr from-ml-gold via-ml-blue to-ml-purple p-[1.5px] rounded-lg shadow-lg">
+                        <div class="w-full h-full bg-ml-obsidian rounded-[7px] flex items-center justify-center text-ml-gold font-bold font-cinzel text-2xl">
+                            I
+                        </div>
+                    </div>
+                    <div>
+                        <span class="text-white font-extrabold text-lg font-cinzel tracking-wider block">INDRA SAPUTRA</span>
+                        <span class="text-[9px] text-ml-blue font-mono tracking-widest uppercase">ROLE: STRUCTURAL / CIVIL ENGINEER</span>
+                    </div>
+                </div>
+                
+                <!-- Lobby Navigation Links -->
+                <div class="hidden md:flex items-center gap-6">
+                    <a href="#tentang" class="px-3 py-1 text-slate-300 hover:text-ml-gold hover:border-b-2 hover:border-ml-gold transition-all font-semibold text-xs uppercase tracking-wider">Hero Bio</a>
+                    <a href="#akademik" class="px-3 py-1 text-slate-300 hover:text-ml-gold hover:border-b-2 hover:border-ml-gold transition-all font-semibold text-xs uppercase tracking-wider">Perjalanan</a>
+                    <a href="#merek-sim" class="px-3 py-1 text-slate-300 hover:text-ml-gold hover:border-b-2 hover:border-ml-gold transition-all font-semibold text-xs uppercase tracking-wider flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-ml-blue animate-ping"></span> Training Camp</a>
+                    <a href="#keahlian" class="px-3 py-1 text-slate-300 hover:text-ml-gold hover:border-b-2 hover:border-ml-gold transition-all font-semibold text-xs uppercase tracking-wider">Atribut</a>
+                    <a href="#hobi" class="px-3 py-1 text-slate-300 hover:text-ml-gold hover:border-b-2 hover:border-ml-gold transition-all font-semibold text-xs uppercase tracking-wider">Hobby</a>
+                    <a href="#kuis" class="px-3 py-1 text-slate-300 hover:text-ml-gold hover:border-b-2 hover:border-ml-gold transition-all font-semibold text-xs uppercase tracking-wider">Ranked Match</a>
+                </div>
+
+                <div class="hidden md:flex">
+                    <a href="#kontak" class="bg-gradient-to-r from-ml-goldDark via-ml-gold to-ml-goldDark hover:scale-105 transition-all text-ml-obsidian font-extrabold py-2 px-6 rounded border border-ml-goldLight shadow-[0_0_15px_rgba(255,215,0,0.3)] text-xs uppercase tracking-widest">
+                        Mulai Mabar
+                    </a>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-slate-300 hover:text-white p-2 rounded-lg bg-ml-panel border border-ml-border">
+                        <i class="fa-solid fa-bars text-xl" id="menu-icon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-ml-panel border-b border-ml-border transition-all duration-300">
+            <div class="px-4 pt-2 pb-6 space-y-3">
+                <a href="#tentang" class="block px-3 py-2.5 rounded text-base font-medium text-slate-300 hover:bg-ml-panelLight hover:text-ml-gold">Hero Bio</a>
+                <a href="#akademik" class="block px-3 py-2.5 rounded text-base font-medium text-slate-300 hover:bg-ml-panelLight hover:text-ml-gold">Perjalanan</a>
+                <a href="#merek-sim" class="block px-3 py-2.5 rounded text-base font-medium text-slate-300 hover:bg-ml-panelLight hover:text-ml-gold">Training Camp</a>
+                <a href="#keahlian" class="block px-3 py-2.5 rounded text-base font-medium text-slate-300 hover:bg-ml-panelLight hover:text-ml-gold">Atribut Utama</a>
+                <a href="#hobi" class="block px-3 py-2.5 rounded text-base font-medium text-slate-300 hover:bg-ml-panelLight hover:text-ml-gold">Hobby & Kreasi</a>
+                <a href="#kuis" class="block px-3 py-2.5 rounded text-base font-medium text-slate-300 hover:bg-ml-panelLight hover:text-ml-gold">Ranked Match</a>
+                <div class="pt-4 px-3">
+                    <a href="#kontak" class="w-full text-center block bg-gradient-to-r from-ml-gold to-ml-goldDark text-ml-obsidian font-bold py-3 px-4 rounded">
+                        Mulai Mabar / Kontak
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero / Lobby Profile Section -->
+    <header class="relative min-h-screen pt-36 pb-16 flex items-center overflow-hidden bg-cover bg-center" style="background-image: linear-gradient(to bottom, rgba(3, 1, 10, 0.85), rgba(3, 1, 10, 0.98)), url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=80');">
+        <!-- Blueprint Grid Pattern Overlay -->
+        <div class="absolute inset-0 blueprint-bg pointer-events-none opacity-20"></div>
+        
+        <!-- Glowing Ambient Lights -->
+        <div class="absolute top-1/4 right-1/4 w-[500px] h-[500px] bg-ml-blue/15 rounded-full blur-[140px] pointer-events-none animate-pulse"></div>
+        <div class="absolute bottom-10 left-10 w-[450px] h-[450px] bg-ml-purple/15 rounded-full blur-[120px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full z-10 py-6">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Profile Avatar Card with Mythical Glory Frame (Left Side) -->
+                <div class="lg:col-span-5 flex flex-col items-center">
+                    <div class="relative w-full max-w-[340px] aspect-square flex items-center justify-center">
+                        
+                        <!-- Mythical Glory Sayap/Wings Ornaments (Background of Avatar) -->
+                        <div class="absolute -inset-10 bg-contain bg-center bg-no-repeat pointer-events-none opacity-90 animate-pulse flex items-center justify-center">
+                            <!-- Custom SVG Wings of Mythical Glory to avoid broken URLs -->
+                            <svg class="w-full h-full max-w-[420px]" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M20 70C50 60 70 30 100 50C130 30 150 60 180 70C160 110 130 140 100 130C70 140 40 110 20 70Z" fill="url(#wing-grad)" opacity="0.3" />
+                                <path d="M10 80C40 75 60 40 100 65C140 40 160 75 190 80C170 120 140 160 100 150C60 160 30 120 10 80Z" stroke="#ffd700" stroke-width="1.5" stroke-dasharray="4 4" />
+                                <defs>
+                                    <linearGradient id="wing-grad" x1="0" y1="0" x2="1" y2="1">
+                                        <stop offset="0%" stop-color="#9d00ff" />
+                                        <stop offset="50%" stop-color="#00d2ff" />
+                                        <stop offset="100%" stop-color="#ffd700" />
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+
+                        <!-- Outer Glowing Mythic Star Frame -->
+                        <div class="absolute inset-0 bg-gradient-to-tr from-ml-purple via-ml-gold to-ml-blue rounded-full p-[3px] ml-mythic-glow animate-spin-slow"></div>
+
+                        <!-- Real Profile Frame container -->
+                        <div class="absolute inset-[8px] bg-ml-obsidian rounded-full overflow-hidden border-4 border-ml-gold/90 flex items-center justify-center">
+                            <!-- User Uploaded Photo -->
+                            <img src="INDRA FOTO GW.jpeg" 
+                                 alt="INDRA SAPUTRA Profile" 
+                                 class="w-full h-full object-cover object-top transition-transform duration-700 hover:scale-110"
+                                 onerror="this.src='https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=600&q=80'">
+                            
+                            <!-- Overlay Vignette -->
+                            <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-80"></div>
+                        </div>
+
+                        <!-- Level Indicator Badge (Bottom Center) -->
+                        <div class="absolute -bottom-3 bg-gradient-to-r from-ml-gold via-yellow-300 to-ml-goldDark text-ml-obsidian font-mono font-extrabold text-xs px-4 py-1 rounded border-2 border-white shadow-lg z-20 uppercase tracking-widest">
+                            LV.19 (SINJAI)
+                        </div>
+
+                        <!-- Top Tier Badge Badge (Top Center) -->
+                        <div class="absolute -top-4 bg-ml-purple border border-ml-gold px-3 py-1 rounded text-[9px] font-mono font-bold tracking-widest text-ml-gold flex items-center gap-1.5 shadow-lg shadow-purple-900/50">
+                            <i class="fa-solid fa-crown text-ml-gold"></i> MYTHICAL GLORY
+                        </div>
+                    </div>
+
+                    <!-- Hero Basic Info Box -->
+                    <div class="mt-8 text-center space-y-2">
+                        <div class="flex items-center justify-center gap-2">
+                            <span class="text-xs font-bold text-slate-400 font-mono tracking-widest uppercase">ID: 10062007 (5042)</span>
+                        </div>
+                        <h2 class="text-2xl font-cinzel font-extrabold text-white tracking-widest flex items-center justify-center gap-2">
+                            INDRA SAPUTRA <i class="fa-solid fa-circle-check text-ml-blue text-lg"></i>
+                        </h2>
+                        <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-ml-purple/20 border border-ml-purple/40 text-[10px] text-purple-300 font-mono uppercase tracking-widest">
+                            <i class="fa-solid fa-bolt"></i> Win Rate: <span class="text-ml-gold font-bold">98.4%</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Hero Selection & Attributes (Right Side) -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded bg-ml-blue/10 border border-ml-blue/30 text-ml-blue font-mono text-xs uppercase tracking-widest">
+                        <i class="fa-solid fa-helmet-safety text-ml-gold"></i> HERO CLASS: CIVIL ENGINEERING / 2025
+                    </div>
+                    
+                    <h1 class="text-3xl sm:text-5xl font-extrabold font-cinzel leading-none tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-ml-gold via-yellow-200 to-ml-blue">
+                        THE INFRASTRUCTURE CONQUEROR
+                    </h1>
+                    
+                    <p class="text-sm sm:text-base text-slate-300 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-sans">
+                        Mahasiswa vokasi D4 Jasa Konstruksi di <span class="text-white font-bold border-b border-ml-gold">Politeknik Negeri Ujung Pandang</span>. Menguasai analisis hitung Mekanika Rekayasa (*Merek*) dan mekanika tanah (*Mektan*) dengan keahlian presisi perancangan visual blueprint.
+                    </p>
+
+                    <!-- MLBB Hero Skill Indicators (Passive + 3 Active Skills) -->
+                    <div class="space-y-4 pt-2">
+                        <h3 class="text-xs font-mono font-bold text-ml-gold tracking-widest uppercase">Hero Skills & Specialties:</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <!-- Skill Passive -->
+                            <div class="flex items-start gap-3 bg-ml-panel/60 border border-ml-border p-3 rounded clip-diagonal">
+                                <div class="w-10 h-10 rounded-full border border-ml-gold bg-black flex items-center justify-center text-ml-gold shrink-0">
+                                    <i class="fa-solid fa-shield text-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-xs font-bold text-slate-100 uppercase font-cinzel">Passive: Civil Integrity</h4>
+                                    <p class="text-[10px] text-slate-400">Analisis presisi otomatis meningkatkan efisiensi biaya material sebesar 30%.</p>
+                                </div>
+                            </div>
+
+                            <!-- Skill 1 -->
+                            <div class="flex items-start gap-3 bg-ml-panel/60 border border-ml-border p-3 rounded clip-diagonal">
+                                <div class="w-10 h-10 rounded-full border border-ml-blue bg-black flex items-center justify-center text-ml-blue shrink-0">
+                                    <i class="fa-solid fa-calculator text-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-xs font-bold text-slate-100 uppercase font-cinzel">Skill 1: Merek Strike</h4>
+                                    <p class="text-[10px] text-slate-400">Penyelesaian instan diagram BMD, SFD, dan NFD dengan kalkulasi momen murni.</p>
+                                </div>
+                            </div>
+
+                            <!-- Skill 2 -->
+                            <div class="flex items-start gap-3 bg-ml-panel/60 border border-ml-border p-3 rounded clip-diagonal">
+                                <div class="w-10 h-10 rounded-full border border-ml-blue bg-black flex items-center justify-center text-ml-blue shrink-0">
+                                    <i class="fa-solid fa-mountain text-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-xs font-bold text-slate-100 uppercase font-cinzel">Skill 2: Mektan Armor</h4>
+                                    <p class="text-[10px] text-slate-400">Daya dukung tanah tinggi menghadapi ancaman konsolidasi dan runtuhnya lereng tanah.</p>
+                                </div>
+                            </div>
+
+                            <!-- Skill 3 (Ulti) -->
+                            <div class="flex items-start gap-3 bg-ml-panel/60 border border-ml-border p-3 rounded clip-diagonal">
+                                <div class="w-10 h-10 rounded-full border border-ml-purple bg-black flex items-center justify-center text-ml-purple shrink-0 animate-pulse">
+                                    <i class="fa-solid fa-compass-drafting text-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-xs font-bold text-slate-100 uppercase font-cinzel">Ultimate: CAD Blueprint</h4>
+                                    <p class="text-[10px] text-slate-400">Menggambar detail struktur kerja 2D/3D secara otomatis tanpa hambatan (*zero rendering crash*).</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-4">
+                        <a href="#merek-sim" class="bg-gradient-to-r from-ml-gold via-yellow-400 to-ml-goldDark text-ml-obsidian font-extrabold py-3.5 px-8 rounded shadow-lg shadow-ml-gold/20 flex items-center justify-center gap-3 uppercase tracking-widest text-xs border border-white">
+                            Masuk Training Camp <i class="fa-solid fa-gamepad"></i>
+                        </a>
+                        <a href="#kuis" class="bg-ml-panel hover:bg-ml-panelLight text-white border border-ml-border font-extrabold py-3.5 px-8 rounded transition-all flex items-center justify-center gap-3 uppercase tracking-widest text-xs">
+                            Mulai Ranked Match <i class="fa-solid fa-trophy text-ml-gold"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- Bio / Info Section (ML Lobby Player Info Style) -->
+    <section id="tentang" class="py-24 bg-ml-panel/40 border-y border-ml-border relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left: ML Character Story -->
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="text-ml-gold font-mono text-xs tracking-widest uppercase block">HERO CHRONICLE</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold font-cinzel text-white tracking-wider">INDRA SAPUTRA</h2>
+                    <p class="text-slate-300 leading-relaxed text-sm sm:text-base">
+                        Dilahirkan di kota pesisir <span class="text-ml-gold font-bold">Sinjai pada tanggal 10 Juni 2007</span>, INDRA SAPUTRA telah dianugerahi bakat spasial dan rekayasa struktural yang murni sejak dini.
+                    </p>
+                    <p class="text-slate-300 leading-relaxed text-sm sm:text-base">
+                        Ia mengembara ke pusat akademik <span class="text-white font-semibold">Politeknik Negeri Ujung Pandang</span>, mengambil jalan hidup sebagai rekayasawan jasa konstruksi tangguh yang menggabungkan kalkulasi momen analitis Merek & Mektan dengan detail rancangan gambar kerja bernilai estetis tinggi.
+                    </p>
+                    <div class="border-l-4 border-ml-gold pl-4 py-1 bg-ml-panel/30">
+                        <p class="text-xs font-mono italic text-slate-300 uppercase tracking-wider">
+                            "Mekanika yang matang menjamin kekokohan mutlak; rancangan visual memuluskan eksekusi nyata."
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Right: ML Stats Table (Atribut Dasar) -->
+                <div class="lg:col-span-7">
+                    <div class="bg-ml-panel border border-ml-border rounded-xl overflow-hidden shadow-2xl relative clip-diagonal">
+                        <div class="absolute inset-0 bg-gradient-to-r from-ml-gold/5 to-ml-purple/5 pointer-events-none"></div>
+                        <div class="bg-ml-panelLight px-6 py-4 border-b border-ml-border flex items-center justify-between">
+                            <span class="text-ml-gold font-bold text-sm tracking-widest font-cinzel uppercase">BASIC ATTRIBUTES (HERO STATS)</span>
+                            <span class="text-xs font-mono text-emerald-400 flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> ONLINE</span>
+                        </div>
+                        <div class="p-6 divide-y divide-ml-border/50 font-mono text-xs sm:text-sm">
+                            <div class="py-3 flex items-center justify-between">
+                                <span class="text-slate-400">NAMA PEMAIN</span>
+                                <span class="text-ml-gold font-extrabold uppercase">INDRA SAPUTRA</span>
+                            </div>
+                            <div class="py-3 flex items-center justify-between">
+                                <span class="text-slate-400">TEMPAT, TANGGAL LAHIR</span>
+                                <span class="text-slate-200">SINJAI, 10 JUNI 2007</span>
+                            </div>
+                            <div class="py-3 flex items-center justify-between">
+                                <span class="text-slate-400">INSTITUSI STUDI</span>
+                                <span class="text-slate-200">POLITEKNIK NEGERI UJUNG PANDANG (PNUP)</span>
+                            </div>
+                            <div class="py-3 flex items-center justify-between">
+                                <span class="text-slate-400">JURUSAN & ANGKATAN</span>
+                                <span class="text-slate-200">TEKNIK SIPIL / ANGKATAN 2025</span>
+                            </div>
+                            <div class="py-3 flex items-center justify-between">
+                                <span class="text-slate-400">PROGRAM STUDI</span>
+                                <span class="text-ml-blue font-bold uppercase">D4 JASA KONSTRUKSI</span>
+                            </div>
+                            <div class="py-3 flex items-center justify-between">
+                                <span class="text-slate-400">TIPE HOBI</span>
+                                <span class="text-purple-400">MENGGAMBAR SKETSA & BERENANG</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Perjalanan / Academic Track -->
+    <section id="akademik" class="py-24 bg-ml-obsidian relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-ml-blue font-mono text-xs tracking-widest uppercase block mb-2">CAMP MISSION TIMELINE</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold font-cinzel text-white tracking-wider">Misi Akademis Sipil</h2>
+                <p class="text-slate-400 mt-4 text-sm sm:text-base">
+                    Mengasah spesialisasi pertahanan sipil dan taktik konstruksi dalam kurikulum vokasi berkualitas dunia.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Pillar 1 -->
+                <div class="bg-ml-panel border border-ml-border p-8 rounded-xl hover:border-ml-gold/40 transition-all group duration-300 clip-diagonal">
+                    <div class="w-14 h-14 rounded bg-ml-blue/10 text-ml-blue flex items-center justify-center text-2xl mb-6 group-hover:bg-gradient-to-tr group-hover:from-ml-gold group-hover:to-ml-blue group-hover:text-ml-obsidian transition-all duration-300 shadow-md">
+                        <i class="fa-solid fa-calculator"></i>
+                    </div>
+                    <h3 class="font-cinzel font-bold text-lg text-white mb-3">Analisis Mekanis</h3>
+                    <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
+                        Kalkulasi kritis persebaran momen bending, tegangan lateral tanah, serta gaya aksial jembatan untuk memastikan keamanan mutlak.
+                    </p>
+                </div>
+
+                <!-- Pillar 2 -->
+                <div class="bg-ml-panel border border-ml-border p-8 rounded-xl hover:border-ml-blue/40 transition-all group duration-300 clip-diagonal">
+                    <div class="w-14 h-14 rounded bg-ml-purple/10 text-ml-purple flex items-center justify-center text-2xl mb-6 group-hover:bg-gradient-to-tr group-hover:from-ml-gold group-hover:to-ml-blue group-hover:text-ml-obsidian transition-all duration-300 shadow-md">
+                        <i class="fa-solid fa-bezier-curve"></i>
+                    </div>
+                    <h3 class="font-cinzel font-bold text-lg text-white mb-3">Seni Gambar Kerja</h3>
+                    <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
+                        Penyusunan gambar CAD modeling presisi tinggi yang menerjemahkan ide struktur ke blueprint lapangan kerja.
+                    </p>
+                </div>
+
+                <!-- Pillar 3 -->
+                <div class="bg-ml-panel border border-ml-border p-8 rounded-xl hover:border-ml-gold/40 transition-all group duration-300 clip-diagonal">
+                    <div class="w-14 h-14 rounded bg-ml-blue/10 text-ml-blue flex items-center justify-center text-2xl mb-6 group-hover:bg-gradient-to-tr group-hover:from-ml-gold group-hover:to-ml-blue group-hover:text-ml-obsidian transition-all duration-300 shadow-md">
+                        <i class="fa-solid fa-helmet-safety"></i>
+                    </div>
+                    <h3 class="font-cinzel font-bold text-lg text-white mb-3">Manajemen Jasa</h3>
+                    <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
+                        Eksplorasi regulasi operasional, kontrol anggaran (RAB), spesifikasi mutu beton, dan mitigasi risiko konstruksi.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE TRAINING CAMP (BEAM SIMULATOR) -->
+    <section id="merek-sim" class="py-24 bg-ml-panel/20 border-t border-ml-border relative">
+        <div class="absolute inset-0 blueprint-bg opacity-15 pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-ml-gold font-mono text-xs tracking-widest uppercase block mb-2">BATTLEFIELD TRAINING CAMP</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold font-cinzel text-white tracking-wider">Simulator Mekanika Rekayasa (Merek)</h2>
+                <p class="text-slate-400 mt-4 text-sm sm:text-base">
+                    Uji ketahanan balok sederhana akibat beban terpusat $P$ di bawah pengaruh kalkulasi Merek murni secara taktis!
+                </p>
+            </div>
+
+            <!-- Simulation Dashboard with ML Game Layout Interface -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                <!-- Left: Control Panel -->
+                <div class="lg:col-span-4 bg-ml-panel border-2 border-ml-gold/50 p-6 rounded-xl flex flex-col justify-between clip-diagonal ml-gold-glow">
+                    <div class="space-y-6">
+                        <h3 class="font-cinzel font-bold text-lg text-white border-b border-ml-border pb-3 flex items-center gap-2">
+                            <i class="fa-solid fa-gamepad text-ml-gold"></i> PANEL MODIFIKASI
+                        </h3>
+                        
+                        <!-- Slider 1: Load P -->
+                        <div class="space-y-2">
+                            <div class="flex justify-between font-mono text-xs">
+                                <span class="text-slate-400">Beban Tekan (P)</span>
+                                <span class="text-ml-gold font-bold" id="val-load">50 kN</span>
+                            </div>
+                            <input type="range" id="input-load" min="10" max="100" value="50" class="w-full accent-ml-gold bg-ml-obsidian h-2 rounded cursor-pointer">
+                        </div>
+
+                        <!-- Slider 2: Position a -->
+                        <div class="space-y-2">
+                            <div class="flex justify-between font-mono text-xs">
+                                <span class="text-slate-400">Jarak Beban (a)</span>
+                                <span class="text-ml-blue font-bold" id="val-pos">5.0 m</span>
+                            </div>
+                            <input type="range" id="input-pos" min="1" max="9" step="0.5" value="5" class="w-full accent-ml-blue bg-ml-obsidian h-2 rounded cursor-pointer">
+                        </div>
+
+                        <!-- Technical Spec Summary -->
+                        <div class="p-4 bg-black/60 border border-ml-border rounded font-mono text-xs space-y-1">
+                            <p class="flex justify-between text-slate-400"><span>Panjang Balok:</span> <span class="text-slate-200">10.0 m</span></p>
+                            <p class="flex justify-between text-slate-400"><span>Tumpuan Kiri (A):</span> <span class="text-slate-200">Sendi</span></p>
+                            <p class="flex justify-between text-slate-400"><span>Tumpuan Kanan (B):</span> <span class="text-slate-200">Rol</span></p>
+                        </div>
+                    </div>
+
+                    <!-- Calculated Attributes -->
+                    <div class="pt-6 border-t border-ml-border mt-6">
+                        <h4 class="font-cinzel font-bold text-xs text-slate-300 mb-3 tracking-widest uppercase">Output Kalkulasi Merek</h4>
+                        <div class="grid grid-cols-2 gap-4 font-mono">
+                            <div class="bg-black/40 p-3 rounded border border-ml-border">
+                                <p class="text-[9px] text-slate-400 uppercase">Reaksi Ra</p>
+                                <p class="text-lg font-bold text-ml-blue" id="out-ra">25.0 kN</p>
+                            </div>
+                            <div class="bg-black/40 p-3 rounded border border-ml-border">
+                                <p class="text-[9px] text-slate-400 uppercase">Reaksi Rb</p>
+                                <p class="text-lg font-bold text-purple-400" id="out-rb">25.0 kN</p>
+                            </div>
+                            <div class="bg-black/60 p-3 rounded border-2 border-ml-gold/40 col-span-2 text-center">
+                                <p class="text-[9px] text-slate-400 uppercase">Momen Maksimum (Mmax)</p>
+                                <p class="text-xl font-bold text-ml-gold" id="out-mmax">125.0 kNm</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Interactive Canvas Simulator -->
+                <div class="lg:col-span-8 bg-ml-panel border border-ml-border p-6 rounded-xl flex flex-col justify-between overflow-hidden clip-diagonal">
+                    <div>
+                        <h3 class="font-cinzel font-bold text-lg text-white mb-2 flex items-center justify-between">
+                            <span>REKAYASA GAYA BALOK</span>
+                            <span class="text-[10px] font-mono text-ml-blue bg-black border border-ml-border px-2 py-0.5 rounded">CUSTOM ROOM ACTIVE</span>
+                        </h3>
+                    </div>
+
+                    <div class="relative flex-grow min-h-[300px] bg-black rounded border border-ml-border/60 p-4 flex items-center justify-center">
+                        <canvas id="merek-canvas" class="w-full h-full max-h-[320px]"></canvas>
+                    </div>
+
+                    <!-- Canvas Legend -->
+                    <div class="grid grid-cols-3 gap-2 text-center text-[10px] font-mono text-slate-400 pt-4 border-t border-ml-border/50 mt-4">
+                        <div class="flex items-center justify-center gap-2"><span class="w-3 h-1 bg-red-500 block"></span> Beban P</div>
+                        <div class="flex items-center justify-center gap-2"><span class="w-3 h-2 bg-blue-500/20 border-t border-ml-blue block"></span> SFD (Geser)</div>
+                        <div class="flex items-center justify-center gap-2"><span class="w-3 h-2 bg-purple-500/20 border-t border-ml-purple block"></span> BMD (Momen)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Skills Section (ML Attribute Chart Style) -->
+    <section id="keahlian" class="py-24 bg-ml-obsidian border-y border-ml-border relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left: Skill Presentation -->
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="text-ml-blue font-mono text-xs tracking-widest uppercase block">HERO ATRIBUTES</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold font-cinzel text-white tracking-wider">Atribut Tempur Sipil</h2>
+                    <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                        Kemampuan taktis struktural INDRA SAPUTRA yang telah diuji dalam skenario perancangan struktur sipil tingkat lanjut.
+                    </p>
+
+                    <!-- Tactical attribute list with progress bar -->
+                    <div class="space-y-4 pt-2">
+                        <!-- Progress 1 -->
+                        <div>
+                            <div class="flex justify-between mb-1.5 font-mono text-xs">
+                                <span class="text-slate-200">ANALISIS MEREK (STRUKTUR)</span>
+                                <span class="text-ml-gold font-bold">95%</span>
+                            </div>
+                            <div class="w-full bg-black rounded-full h-2 overflow-hidden border border-ml-border">
+                                <div class="bg-gradient-to-r from-ml-blue to-ml-gold h-2 rounded-full" style="width: 95%"></div>
+                            </div>
+                        </div>
+
+                        <!-- Progress 2 -->
+                        <div>
+                            <div class="flex justify-between mb-1.5 font-mono text-xs">
+                                <span class="text-slate-200">ANALISIS MEKTAN (TANAH)</span>
+                                <span class="text-ml-gold font-bold">90%</span>
+                            </div>
+                            <div class="w-full bg-black rounded-full h-2 overflow-hidden border border-ml-border">
+                                <div class="bg-gradient-to-r from-ml-blue to-ml-gold h-2 rounded-full" style="width: 90%"></div>
+                            </div>
+                        </div>
+
+                        <!-- Progress 3 -->
+                        <div>
+                            <div class="flex justify-between mb-1.5 font-mono text-xs">
+                                <span class="text-slate-200">CAD MODELING & GAMBAR TEKNIK</span>
+                                <span class="text-ml-gold font-bold">92%</span>
+                            </div>
+                            <div class="w-full bg-black rounded-full h-2 overflow-hidden border border-ml-border">
+                                <div class="bg-gradient-to-r from-ml-blue to-ml-gold h-2 rounded-full" style="width: 92%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: ML-Style Interactive Radar / Attributes Showcase -->
+                <div class="lg:col-span-7 flex justify-center">
+                    <div class="w-full max-w-[400px] aspect-square bg-ml-panel border-2 border-ml-border rounded-2xl p-6 flex flex-col justify-between clip-diagonal relative">
+                        <div class="absolute inset-0 bg-gradient-to-t from-ml-purple/10 to-transparent pointer-events-none"></div>
+                        <h3 class="text-center font-cinzel font-extrabold text-white text-sm tracking-widest border-b border-ml-border pb-3 uppercase">Peta Kemampuan Atribut</h3>
+                        
+                        <!-- Embedded Responsive SVG Radar Graphic representing ML Stats -->
+                        <div class="flex-grow flex items-center justify-center my-4">
+                            <svg class="w-full max-w-[280px]" viewBox="0 0 120 120">
+                                <!-- Background hexagon rings -->
+                                <polygon points="60,10 103,35 103,85 60,110 17,85 17,35" fill="none" stroke="rgba(255, 215, 0, 0.15)" stroke-width="1" />
+                                <polygon points="60,25 93,44 93,76 60,95 27,76 27,44" fill="none" stroke="rgba(0, 210, 255, 0.1)" stroke-width="0.8" />
+                                <polygon points="60,40 82,53 82,67 60,80 38,67 38,53" fill="none" stroke="rgba(255, 255, 255, 0.05)" stroke-width="0.5" />
+                                
+                                <!-- Axis Lines -->
+                                <line x1="60" y1="10" x2="60" y2="110" stroke="rgba(255, 255, 255, 0.1)" stroke-width="0.5" />
+                                <line x1="17" y1="35" x2="103" y2="85" stroke="rgba(255, 255, 255, 0.1)" stroke-width="0.5" />
+                                <line x1="17" y1="85" x2="103" y2="35" stroke="rgba(255, 255, 255, 0.1)" stroke-width="0.5" />
+
+                                <!-- Labels -->
+                                <text x="60" y="7" font-size="5" font-family="monospace" fill="#ffd700" text-anchor="middle">MEREK</text>
+                                <text x="106" y="35" font-size="5" font-family="monospace" fill="#00d2ff" text-anchor="start">MEKTAN</text>
+                                <text x="106" y="88" font-size="5" font-family="monospace" fill="#ffffff" text-anchor="start">CAD</text>
+                                <text x="60" y="117" font-size="5" font-family="monospace" fill="#9d00ff" text-anchor="middle">MANAJEMEN</text>
+                                <text x="14" y="88" font-size="5" font-family="monospace" fill="#ffffff" text-anchor="end">BACA GBR</text>
+                                <text x="14" y="35" font-size="5" font-family="monospace" fill="#00d2ff" text-anchor="end">ESTETIKA</text>
+
+                                <!-- Actual Stat Plot (Shape representation of INDRA's skills) -->
+                                <!-- Stat values: Merek 95%, Mektan 90%, CAD 92%, Manajemen 80%, Baca Gbr 94%, Estetika 85% -->
+                                <polygon points="60,15 98,40 99,80 60,100 21,81 23,40" fill="rgba(0, 210, 255, 0.35)" stroke="#ffd700" stroke-width="1.2" />
+                                <circle cx="60" cy="15" r="1.5" fill="#ffd700" />
+                                <circle cx="98" cy="40" r="1.5" fill="#ffd700" />
+                                <circle cx="99" cy="80" r="1.5" fill="#ffd700" />
+                                <circle cx="60" cy="100" r="1.5" fill="#ffd700" />
+                                <circle cx="21" cy="81" r="1.5" fill="#ffd700" />
+                                <circle cx="23" cy="40" r="1.5" fill="#ffd700" />
+                            </svg>
+                        </div>
+
+                        <!-- Mini ML-inspired Footer Card stats -->
+                        <div class="grid grid-cols-2 gap-2 text-center text-[10px] font-mono border-t border-ml-border/50 pt-3 mt-2">
+                            <div><span class="text-slate-400">DURABILITY:</span> <span class="text-emerald-400 font-bold">HIGH</span></div>
+                            <div><span class="text-slate-400">OFFENSE (MEREK):</span> <span class="text-ml-gold font-bold">MAX</span></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Hobby & Balanced Side (ML Graphic Display) -->
+    <section id="hobi" class="py-24 bg-ml-obsidian">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-ml-purple font-mono text-xs tracking-widest uppercase block mb-2">OFF-DUTY RECREATION</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold font-cinzel text-white tracking-wider">Hobi & Penyeimbang Hidup</h2>
+                <p class="text-slate-400 mt-4 text-sm sm:text-base">
+                    Menjaga kebugaran dan ketajaman spasial melalui hobi melukis estetika serta berenang secara dinamis.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Hobby Card 1: Drawing (ML skin/art card style) -->
+                <div class="bg-ml-panel border border-ml-border rounded-xl overflow-hidden shadow-2xl hover:border-ml-gold/50 transition-all duration-300 flex flex-col justify-between clip-diagonal">
+                    <div class="p-8 space-y-4">
+                        <div class="flex items-center justify-between">
+                            <div class="w-12 h-12 rounded bg-ml-purple/15 text-ml-purple flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-paint-brush"></i>
+                            </div>
+                            <span class="text-xs font-mono text-ml-purple font-bold tracking-widest">VISUAL ART SKIN</span>
+                        </div>
+                        <h3 class="font-cinzel font-bold text-xl text-white tracking-wide">Seni Menggambar Sketsa</h3>
+                        <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                            Menggambar melatih ketajaman visual, pemahaman perspektif ruang, proporsi bayangan, serta kesabaran tinggi. Keterampilan ini sangat mendukung visualisasi layout gambar teknik sipil yang rapi, detail, dan estetis.
+                        </p>
+                        
+                        <div class="pt-4">
+                            <div class="relative rounded overflow-hidden border border-ml-border h-48 ml-cyan-glow">
+                                <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=600&q=80" 
+                                     alt="Artistic Drawing Indra Saputra" 
+                                     class="w-full h-full object-cover opacity-80 hover:scale-105 transition-all duration-500"
+                                     onerror="this.style.display='none'">
+                                <div class="absolute inset-0 bg-gradient-to-t from-black via-black/25 to-transparent"></div>
+                                <span class="absolute bottom-3 left-3 text-[10px] font-mono text-ml-blue bg-black/80 px-2 py-1 rounded">PERSPEKTIF RUANG</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hobby Card 2: Swimming -->
+                <div class="bg-ml-panel border border-ml-border rounded-xl overflow-hidden shadow-2xl hover:border-ml-blue/50 transition-all duration-300 flex flex-col justify-between clip-diagonal">
+                    <div class="p-8 space-y-4">
+                        <div class="flex items-center justify-between">
+                            <div class="w-12 h-12 rounded bg-ml-blue/15 text-ml-blue flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-person-swimming"></i>
+                            </div>
+                            <span class="text-xs font-mono text-ml-blue font-bold tracking-widest">AQUATIC ENDURANCE</span>
+                        </div>
+                        <h3 class="font-cinzel font-bold text-xl text-white tracking-wide">Olahraga Berenang</h3>
+                        <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                            Olahraga berenang melatih kesehatan kardiovaskular, daya tahan fisik, ketahanan pernapasan, serta disiplin diri yang kuat. Ketahanan fisik ini sangat dibutuhkan dalam mempersiapkan stamina kerja operasional di lapangan konstruksi.
+                        </p>
+                        
+                        <div class="pt-4">
+                            <div class="relative rounded overflow-hidden border border-ml-border h-48 ml-cyan-glow">
+                                <img src="https://images.unsplash.com/photo-1576016770956-debb63d900ef?auto=format&fit=crop&w=600&q=80" 
+                                     alt="Swimming Stamina Indra Saputra" 
+                                     class="w-full h-full object-cover opacity-80 hover:scale-105 transition-all duration-500"
+                                     onerror="this.style.display='none'">
+                                <div class="absolute inset-0 bg-gradient-to-t from-black via-black/25 to-transparent"></div>
+                                <span class="absolute bottom-3 left-3 text-[10px] font-mono text-ml-blue bg-black/80 px-2 py-1 rounded">STAMINA & DISIPLIN</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Civil Engineering Quiz Section (ML Ranked Match Style) -->
+    <section id="kuis" class="py-24 bg-ml-panel/20 border-t border-ml-border relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-ml-blue font-mono text-xs tracking-widest uppercase block mb-2">RANKED MATCH ARENA</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold font-cinzel text-white tracking-wider">Ranked Match: Merek & Mektan</h2>
+                <p class="text-slate-400 mt-4 text-sm sm:text-base">
+                    Uji kelayakan akademik Anda sekarang! Selesaikan 4 kuis struktur untuk mengamankan bintang promosi Anda ke rank Mythical Glory.
+                </p>
+            </div>
+
+            <!-- Quiz Container -->
+            <div class="max-w-3xl mx-auto bg-ml-panel border-2 border-ml-gold rounded-xl overflow-hidden shadow-2xl clip-diagonal ml-gold-glow">
+                <!-- Quiz Header -->
+                <div class="bg-ml-panelLight px-6 py-4 border-b border-ml-border flex justify-between items-center">
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-graduation-cap text-ml-gold"></i>
+                        <span class="text-white font-bold text-xs sm:text-sm font-cinzel tracking-widest">DRAFT PICK PHASE</span>
+                    </div>
+                    <span id="quiz-progress" class="text-xs font-mono text-ml-blue">Pertanyaan 1 dari 4</span>
+                </div>
+
+                <!-- Quiz Body -->
+                <div class="p-6 sm:p-10">
+                    <div id="quiz-card" class="space-y-6">
+                        <!-- Question Text -->
+                        <div class="p-4 sm:p-6 bg-black/80 border border-ml-border rounded-xl">
+                            <h3 id="question-text" class="text-base sm:text-lg font-bold text-white leading-relaxed">
+                                Apa nama diagram yang digunakan untuk merepresentasikan gaya geser dalam analisis Merek?
+                            </h3>
+                        </div>
+
+                        <!-- Options List -->
+                        <div class="grid grid-cols-1 gap-3" id="options-container">
+                            <!-- Dynamic buttons will be loaded here -->
+                        </div>
+                    </div>
+
+                    <!-- Quiz Result Area (hidden initially) -->
+                    <div id="result-card" class="hidden text-center py-6 space-y-6">
+                        <div class="w-20 h-20 bg-ml-gold/25 text-ml-gold rounded-full flex items-center justify-center text-4xl mx-auto border-2 border-ml-gold animate-bounce">
+                            <i class="fa-solid fa-trophy"></i>
+                        </div>
+                        <div class="space-y-2">
+                            <h3 class="text-2xl font-bold font-cinzel text-white tracking-wider">MATCH RESULT: VICTORY!</h3>
+                            <p id="score-text" class="text-slate-300 text-sm sm:text-base">Anda berhasil menjawab benar 0 dari 4 pertanyaan.</p>
+                        </div>
+                        <div class="p-4 bg-black/50 rounded-xl max-w-md mx-auto text-xs text-slate-300 font-mono" id="feedback-text">
+                            Luar biasa! Pemahaman teori dasar Anda tentang mekanika teknik dan karakteristik tanah sudah sangat mapan.
+                        </div>
+                        <button id="restart-btn" class="bg-gradient-to-r from-ml-gold via-yellow-400 to-ml-goldDark text-ml-obsidian font-extrabold py-3 px-8 rounded shadow-lg shadow-ml-gold/20 text-xs tracking-widest uppercase border border-white">
+                            Mainkan Match Lagi
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Action Section (ML Mabar Lobby Style) -->
+    <section id="kontak" class="py-24 bg-ml-obsidian relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gradient-to-tr from-ml-panel via-ml-obsidian to-ml-panel border border-ml-border rounded-3xl p-8 sm:p-12 lg:p-16 relative overflow-hidden shadow-2xl clip-diagonal">
+                <!-- Accents -->
+                <div class="absolute -top-12 -right-12 w-64 h-64 bg-ml-blue/10 rounded-full blur-3xl"></div>
+                <div class="absolute -bottom-12 -left-12 w-64 h-64 bg-ml-purple/10 rounded-full blur-3xl"></div>
+
+                <div class="relative z-10 max-w-4xl mx-auto text-center space-y-8">
+                    <span class="text-ml-gold font-mono text-xs tracking-widest uppercase block">TEAM LOBBY RECRUITMENT</span>
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold font-cinzel text-white leading-tight tracking-wider">
+                        Undang INDRA SAPUTRA Masuk Tim Anda?
+                    </h2>
+                    <p class="text-slate-300 max-w-2xl mx-auto text-sm sm:text-base leading-relaxed">
+                        Siap diajak berkolaborasi dalam pengerjaan proyek konstruksi sipil, kompetisi perancangan jembatan, magang vokasi konstruksi, maupun diskusi teoritis mekanis.
+                    </p>
+
+                    <!-- Contact Details Badges -->
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center items-center pt-4">
+                        <a href="mailto:indra.saputra@student.pnup.ac.id" class="flex items-center gap-3 bg-black/90 border border-ml-border px-6 py-3.5 rounded hover:border-ml-blue/40 transition-all text-sm w-full sm:w-auto justify-center font-mono">
+                            <i class="fa-solid fa-envelope text-ml-blue text-base"></i>
+                            <span class="text-slate-200">indra.saputra@student.pnup.ac.id</span>
+                        </a>
+                        <div class="flex items-center gap-3 bg-black/90 border border-ml-border px-6 py-3.5 rounded text-sm w-full sm:w-auto justify-center font-mono">
+                            <i class="fa-solid fa-location-dot text-ml-gold text-base"></i>
+                            <span class="text-slate-200">SINJAI & MAKASSAR, INDONESIA</span>
+                        </div>
+                    </div>
+
+                    <!-- Message notification box -->
+                    <div id="contact-success" class="hidden max-w-md mx-auto p-4 bg-emerald-500/10 border border-emerald-500/20 rounded text-emerald-400 text-xs font-semibold">
+                        <i class="fa-solid fa-check-circle mr-2"></i> Undangan dikirim! Formulir ini adalah simulasi, harap hubungi melalui email resmi di atas untuk berdiskusi langsung.
+                    </div>
+
+                    <!-- Contact Form -->
+                    <form id="contact-form" class="max-w-lg mx-auto text-left space-y-4 pt-6">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-2 font-mono">NICKNAME PEMANGGIL</label>
+                                <input type="text" required class="w-full bg-black/80 border border-ml-border rounded px-4 py-3 text-slate-200 text-sm focus:outline-none focus:border-ml-blue transition-colors">
+                            </div>
+                            <div>
+                                <label class="block text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-2 font-mono">KATEGORI MISI (SUBJEK)</label>
+                                <input type="text" required class="w-full bg-black/80 border border-ml-border rounded px-4 py-3 text-slate-200 text-sm focus:outline-none focus:border-ml-blue transition-colors">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-2 font-mono">DESKRIPSI MISI KOLABORASI</label>
+                            <textarea rows="4" required class="w-full bg-black/80 border border-ml-border rounded px-4 py-3 text-slate-200 text-sm focus:outline-none focus:border-ml-blue transition-colors" placeholder="Tulis rincian pesan kolaborasi konstruksi atau sapaan hangat mabar Anda..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-gradient-to-r from-ml-blue via-ml-purple to-ml-blue hover:scale-[1.01] text-white font-extrabold py-3.5 px-6 rounded transition-all shadow-lg text-xs uppercase tracking-widest border border-ml-border">
+                            Kirim Undangan Simulasi <i class="fa-solid fa-paper-plane ml-1"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-ml-obsidian border-t border-ml-border py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="flex items-center gap-3">
+                    <div class="w-8 h-8 rounded bg-gradient-to-tr from-ml-gold to-ml-blue flex items-center justify-center text-ml-obsidian font-bold text-base font-cinzel">
+                        I
+                    </div>
+                    <div>
+                        <span class="text-white font-extrabold text-sm tracking-wide block font-cinzel">INDRA SAPUTRA</span>
+                        <span class="text-[9px] text-slate-500 uppercase tracking-widest font-mono">MYTHICAL GLORY PORTFOLIO &copy; 2026</span>
+                    </div>
+                </div>
+                
+                <div class="flex items-center gap-6 text-xs text-slate-400 font-mono">
+                    <p>D4 JASA KONSTRUKSI - TEKNIK SIPIL - PNUP 2025</p>
+                </div>
+                
+                <div class="flex gap-4">
+                    <a href="#" class="text-slate-500 hover:text-white transition-colors"><i class="fa-brands fa-linkedin-in text-lg"></i></a>
+                    <a href="#" class="text-slate-500 hover:text-white transition-colors"><i class="fa-brands fa-github text-lg"></i></a>
+                    <a href="#" class="text-slate-500 hover:text-white transition-colors"><i class="fa-brands fa-instagram text-lg"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive JS Functionality for Mobile Menu, Simulator, and Quiz -->
+    <script>
+        // 1. Mobile Menu Toggle Logic
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            if (mobileMenu.classList.contains('hidden')) {
+                menuIcon.className = 'fa-solid fa-bars text-xl';
+            } else {
+                menuIcon.className = 'fa-solid fa-xmark text-xl';
+            }
+        });
+
+        // Close mobile menu when links are clicked
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuIcon.className = 'fa-solid fa-bars text-xl';
+            });
+        });
+
+        // 2. INTERACTIVE BEAM CALCULATOR (MEREK SIMULATOR)
+        const inputLoad = document.getElementById('input-load');
+        const inputPos = document.getElementById('input-pos');
+        const valLoad = document.getElementById('val-load');
+        const valPos = document.getElementById('val-pos');
+        const outRa = document.getElementById('out-ra');
+        const outRb = document.getElementById('out-rb');
+        const outMmax = document.getElementById('out-mmax');
+        const canvas = document.getElementById('merek-canvas');
+        const ctx = canvas.getContext('2d');
+
+        // Beam variables
+        const L = 10; // Total length in meters
+
+        function calculateAndDraw() {
+            const P = parseFloat(inputLoad.value); // kN
+            const a = parseFloat(inputPos.value);  // meters
+            const b = L - a;                      // meters
+
+            // Update UI sliders text
+            valLoad.textContent = `${P} kN`;
+            valPos.textContent = `${a.toFixed(1)} m`;
+
+            // Reaction calculation
+            const Ra = (P * b) / L;
+            const Rb = (P * a) / L;
+            const Mmax = (P * a * b) / L;
+
+            // Update UI outputs
+            outRa.textContent = `${Ra.toFixed(1)} kN`;
+            outRb.textContent = `${Rb.toFixed(1)} kN`;
+            outMmax.textContent = `${Mmax.toFixed(1)} kNm`;
+
+            // Draw to Canvas
+            drawSimulation(P, a, Ra, Rb, Mmax);
+        }
+
+        function drawSimulation(P, a, Ra, Rb, Mmax) {
+            // Resize canvas dynamically to fit container
+            const dpr = window.devicePixelRatio || 1;
+            const rect = canvas.getBoundingClientRect();
+            canvas.width = rect.width * dpr;
+            canvas.height = rect.height * dpr;
+            ctx.scale(dpr, dpr);
+
+            const w = rect.width;
+            const h = rect.height;
+
+            ctx.clearRect(0, 0, w, h);
+
+            // Layout limits
+            const padX = 50;
+            const beamY = 70;
+            const beamW = w - 2 * padX;
+
+            // 1. Draw Pinned Support (A) at left
+            ctx.strokeStyle = '#00d2ff';
+            ctx.fillStyle = '#0d0722';
+            ctx.lineWidth = 2;
+            ctx.beginPath();
+            ctx.moveTo(padX, beamY);
+            ctx.lineTo(padX - 10, beamY + 15);
+            ctx.lineTo(padX + 10, beamY + 15);
+            ctx.closePath();
+            ctx.fill();
+            ctx.stroke();
+
+            // 2. Draw Roller Support (B) at right
+            ctx.strokeStyle = '#9d00ff';
+            ctx.beginPath();
+            ctx.arc(padX + beamW, beamY + 7, 6, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.stroke();
+            ctx.beginPath();
+            ctx.moveTo(padX + beamW - 10, beamY + 14);
+            ctx.lineTo(padX + beamW + 10, beamY + 14);
+            ctx.stroke();
+
+            // 3. Draw Beam Line
+            ctx.strokeStyle = '#ffffff';
+            ctx.lineWidth = 4;
+            ctx.beginPath();
+            ctx.moveTo(padX, beamY);
+            ctx.lineTo(padX + beamW, beamY);
+            ctx.stroke();
+
+            // 4. Draw Load Arrow (P)
+            const loadX = padX + (a / L) * beamW;
+            ctx.strokeStyle = '#ef4444'; // Red arrow
+            ctx.fillStyle = '#ef4444';
+            ctx.lineWidth = 3;
+            ctx.beginPath();
+            ctx.moveTo(loadX, beamY - 40);
+            ctx.lineTo(loadX, beamY - 5);
+            ctx.stroke();
+
+            // Arrowhead
+            ctx.beginPath();
+            ctx.moveTo(loadX - 6, beamY - 12);
+            ctx.lineTo(loadX, beamY - 2);
+            ctx.lineTo(loadX + 6, beamY - 12);
+            ctx.fill();
+
+            // Load text label
+            ctx.font = 'bold 11px JetBrains Mono, monospace';
+            ctx.fillStyle = '#ef4444';
+            ctx.fillText(`P = ${P} kN`, loadX + 8, beamY - 25);
+
+            // Support labels
+            ctx.fillStyle = '#94a3b8';
+            ctx.font = '10px JetBrains Mono, monospace';
+            ctx.fillText('A (Sendi)', padX - 20, beamY + 30);
+            ctx.fillText('B (Rol)', padX + beamW - 20, beamY + 30);
+
+            // 5. Draw Shear Force Diagram (SFD)
+            const sfdY = beamY + 70;
+            const sfdScale = 0.8; // Scale factor to fit inside canvas
+            
+            ctx.lineWidth = 1;
+            ctx.strokeStyle = 'rgba(148, 163, 184, 0.3)';
+            // Baseline SFD
+            ctx.beginPath();
+            ctx.moveTo(padX, sfdY);
+            ctx.lineTo(padX + beamW, sfdY);
+            ctx.stroke();
+
+            // SFD shape filled
+            ctx.fillStyle = 'rgba(0, 210, 255, 0.15)';
+            ctx.strokeStyle = '#00d2ff';
+            ctx.lineWidth = 2;
+            ctx.beginPath();
+            ctx.moveTo(padX, sfdY);
+            ctx.lineTo(padX, sfdY - Ra * sfdScale);
+            ctx.lineTo(loadX, sfdY - Ra * sfdScale);
+            ctx.lineTo(loadX, sfdY + Rb * sfdScale);
+            ctx.lineTo(padX + beamW, sfdY + Rb * sfdScale);
+            ctx.lineTo(padX + beamW, sfdY);
+            ctx.closePath();
+            ctx.fill();
+            ctx.stroke();
+
+            // SFD Labels
+            ctx.fillStyle = '#00d2ff';
+            ctx.font = '10px JetBrains Mono, monospace';
+            ctx.fillText(`+${Ra.toFixed(1)}`, padX - 35, sfdY - Ra * sfdScale + 4);
+            ctx.fillStyle = '#9d00ff';
+            ctx.fillText(`-${Rb.toFixed(1)}`, padX + beamW + 8, sfdY + Rb * sfdScale + 4);
+            ctx.fillStyle = '#94a3b8';
+            ctx.fillText('SFD (Gaya Lintang)', padX + 10, sfdY - 15);
+
+            // 6. Draw Bending Moment Diagram (BMD)
+            const bmdY = sfdY + 80;
+            const bmdScale = 0.5; // Scale factor
+
+            // Baseline BMD
+            ctx.strokeStyle = 'rgba(148, 163, 184, 0.3)';
+            ctx.lineWidth = 1;
+            ctx.beginPath();
+            ctx.moveTo(padX, bmdY);
+            ctx.lineTo(padX + beamW, bmdY);
+            ctx.stroke();
+
+            // BMD shape filled (in structural mechanics civil engineering, tension is usually drawn downwards)
+            ctx.fillStyle = 'rgba(157, 0, 255, 0.15)';
+            ctx.strokeStyle = '#9d00ff';
+            ctx.lineWidth = 2;
+            ctx.beginPath();
+            ctx.moveTo(padX, bmdY);
+            ctx.lineTo(loadX, bmdY + Mmax * bmdScale);
+            ctx.lineTo(padX + beamW, bmdY);
+            ctx.closePath();
+            ctx.fill();
+            ctx.stroke();
+
+            // BMD Labels
+            ctx.fillStyle = '#ffd700';
+            ctx.font = 'bold 10px JetBrains Mono, monospace';
+            ctx.fillText(`Mmax = ${Mmax.toFixed(1)} kNm`, loadX + 10, bmdY + Mmax * bmdScale + 12);
+            ctx.fillStyle = '#94a3b8';
+            ctx.fillText('BMD (Momen Lentur)', padX + 10, bmdY - 10);
+        }
+
+        // Attach Event Listeners to inputs
+        inputLoad.addEventListener('input', calculateAndDraw);
+        inputPos.addEventListener('input', calculateAndDraw);
+        window.addEventListener('resize', calculateAndDraw);
+
+        // Initial trigger
+        calculateAndDraw();
+
+        // 3. Quiz Logic (Merek & Mektan)
+        const quizData = [
+            {
+                question: "Diagram apa yang memvisualisasikan persebaran gaya geser melintang di sepanjang bentang balok pada Merek?",
+                options: [
+                    "Bending Moment Diagram (BMD)",
+                    "Shear Force Diagram (SFD)",
+                    "Normal Force Diagram (NFD)",
+                    "Free Body Diagram (FBD)"
+                ],
+                correct: 1
+            },
+            {
+                question: "Manakah parameter tanah di bawah ini yang berkaitan dengan konsolidasi dan penurunan tanah lempung jenuh pada Mektan?",
+                options: [
+                    "Kuat Geser Langsung",
+                    "Koefisien Permeabilitas",
+                    "Indeks Kompresibilitas (Cc)",
+                    "Kepadatan Relatif"
+                ],
+                correct: 2
+            },
+            {
+                question: "Pada struktur portal statis tertentu, tumpuan manakah yang mampu menahan gaya vertikal, horizontal, sekaligus momen?",
+                options: [
+                    "Tumpuan Jepit",
+                    "Tumpuan Sendi / Engsel",
+                    "Tumpuan Rol",
+                    "Tumpuan Bebas"
+                ],
+                correct: 0
+            },
+            {
+                question: "Aspek utama manakah yang harus paling diutamakan dalam membaca kode besi tulangan polos/ulir pada gambar kerja struktur beton?",
+                options: [
+                    "Estetika warna beton luar",
+                    "Nama pabrikan pembuat semen",
+                    "Jumlah batangan, diameter (D/ø), dan jarak sengkang",
+                    "Sudut elevasi penyinaran matahari"
+                ],
+                correct: 2
+            }
+        ];
+
+        let currentQuestionIndex = 0;
+        let score = 0;
+
+        const questionText = document.getElementById('question-text');
+        const optionsContainer = document.getElementById('options-container');
+        const quizProgress = document.getElementById('quiz-progress');
+        const quizCard = document.getElementById('quiz-card');
+        const resultCard = document.getElementById('result-card');
+        const scoreText = document.getElementById('score-text');
+        const feedbackText = document.getElementById('feedback-text');
+        const restartBtn = document.getElementById('restart-btn');
+
+        function loadQuestion() {
+            const currentQuestion = quizData[currentQuestionIndex];
+            quizProgress.textContent = `Pertanyaan ${currentQuestionIndex + 1} dari ${quizData.length}`;
+            questionText.textContent = currentQuestion.question;
+            optionsContainer.innerHTML = '';
+
+            currentQuestion.options.forEach((option, index) => {
+                const button = document.createElement('button');
+                button.className = 'w-full text-left px-5 py-4 bg-black border border-ml-border hover:border-ml-blue hover:bg-ml-panelLight rounded text-slate-300 hover:text-white transition-all text-sm flex items-center justify-between group';
+                button.innerHTML = `
+                    <span>${option}</span>
+                    <i class="fa-regular fa-circle text-slate-600 group-hover:text-ml-blue transition-colors"></i>
+                `;
+                button.addEventListener('click', () => handleOptionClick(index));
+                optionsContainer.appendChild(button);
+            });
+        }
+
+        function handleOptionClick(selectedIndex) {
+            const currentQuestion = quizData[currentQuestionIndex];
+            if (selectedIndex === currentQuestion.correct) {
+                score++;
+            }
+
+            currentQuestionIndex++;
+            if (currentQuestionIndex < quizData.length) {
+                loadQuestion();
+            } else {
+                showResults();
+            }
+        }
+
+        function showResults() {
+            quizCard.classList.add('hidden');
+            resultCard.classList.remove('hidden');
+            scoreText.textContent = `Anda berhasil menjawab benar ${score} dari ${quizData.length} pertanyaan.`;
+            
+            if (score === quizData.length) {
+                feedbackText.textContent = "Sempurna! MVP Match! Pemahaman teoretis Anda mengenai prinsip-prinsip Mekanika Rekayasa (Merek) dan Mekanika Tanah (Mektan) sangat mengesankan.";
+            } else if (score >= 2) {
+                feedbackText.textContent = "Sangat Baik! Naik Bintang! Anda memiliki pondasi analitis sipil yang kuat. Teruskan dedikasi ini dalam perkuliahan D4 Jasa Konstruksi.";
+            } else {
+                feedbackText.textContent = "Poin Evaluasi: Kurang Bintang! Pertajam kembali pemahaman diagram BMD/SFD Merek serta klasifikasi mekanis tanah pada perkuliahan mendatang.";
+            }
+        }
+
+        function restartQuiz() {
+            currentQuestionIndex = 0;
+            score = 0;
+            resultCard.classList.add('hidden');
+            quizCard.classList.remove('hidden');
+            loadQuestion();
+        }
+
+        restartBtn.addEventListener('click', restartQuiz);
+
+        // Initialize quiz on load
+        loadQuestion();
+
+        // 4. Contact Form Submission (Simulated)
+        const contactForm = document.getElementById('contact-form');
+        const contactSuccess = document.getElementById('contact-success');
+
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            contactSuccess.classList.remove('hidden');
+            contactForm.reset();
+            setTimeout(() => {
+                contactSuccess.classList.add('hidden');
+            }, 6000);
+        });
+    </script>
+</body>
+</html>
